@@ -1,5 +1,13 @@
+import './Footer.css'
+
 const Footer = () => {
-  return <div>Footer</div>
+  return (
+    <footer id="footer">
+      <div className="container">
+        <div className="footer">FOOTER</div>
+      </div>
+    </footer>
+  )
 }
 
 export default Footer
